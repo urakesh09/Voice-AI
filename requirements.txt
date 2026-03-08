@@ -1,0 +1,9 @@
+setuptools
+faster-whisper
+jiwer
+requests
+numpy
+tqdm
+pydantic
+pytest
+tabulate
